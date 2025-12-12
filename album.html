@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Album — Minimal Dark</title>
+  <link rel="stylesheet" href="dist/styles.css">
+</head>
+<body class="bg-[#07070b] text-slate-200 min-h-screen p-6">
+  <main class="max-w-4xl mx-auto">
+    <header class="mb-6 flex items-center gap-4">
+      <img id="album-cover" src="assets/cover.svg" alt="cover" class="w-28 h-28 rounded shadow" />
+      <div>
+        <h1 id="album-title" class="text-2xl font-semibold">Album Title</h1>
+        <div id="album-artist" class="text-slate-400">Artist</div>
+        <div id="album-date" class="text-xs text-slate-500 mt-1">Release date</div>
+      </div>
+    </header>
+
+    <section id="tracks" class="space-y-4">
+      <!-- populated by album.js -->
+    </section>
+
+    <footer class="mt-8 text-xs text-slate-500">Back to <a href="index.html" class="text-accent hover:underline">release</a></footer>
+  </main>
+
+  <script src="album.js"></script>
+</body>
+</html>

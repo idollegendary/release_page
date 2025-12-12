@@ -1,0 +1,11 @@
+{
+  "title": "Sample Album",
+  "artist": "Назва артиста",
+  "releaseDate": "2025-11-01",
+  "cover": "assets/cover.svg",
+  "tracks": [
+    {"title": "Track One", "artist": "Назва артиста", "duration": "3:12", "audio": "assets/sample.mp3"},
+    {"title": "Track Two", "artist": "Назва артиста", "duration": "4:05", "audio": "assets/sample.mp3"},
+    {"title": "Track Three", "artist": "Назва артиста", "duration": "3:45", "audio": "assets/sample.mp3"}
+  ]
+}
